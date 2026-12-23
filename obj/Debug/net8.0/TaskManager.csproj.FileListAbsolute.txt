@@ -1,0 +1,14 @@
+C:\Users\TOP\Desktop\TaskManager\bin\Debug\net8.0\TaskManager.exe
+C:\Users\TOP\Desktop\TaskManager\bin\Debug\net8.0\TaskManager.deps.json
+C:\Users\TOP\Desktop\TaskManager\bin\Debug\net8.0\TaskManager.runtimeconfig.json
+C:\Users\TOP\Desktop\TaskManager\bin\Debug\net8.0\TaskManager.dll
+C:\Users\TOP\Desktop\TaskManager\bin\Debug\net8.0\TaskManager.pdb
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.AssemblyInfoInputs.cache
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.AssemblyInfo.cs
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.dll
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\refint\TaskManager.dll
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.pdb
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\TaskManager.genruntimeconfig.cache
+C:\Users\TOP\Desktop\TaskManager\obj\Debug\net8.0\ref\TaskManager.dll
